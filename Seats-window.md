@@ -1,3 +1,0 @@
-The seats window appear when the user finish his choices from The information movie window and click continue ,the user can select the seat , And the window will appear as many as number of seats chosen .
-The seats window shows the 3 block in each room and seat number  and make the non-available seat gray and can not click it ,and show the available seats in color ,That’s will help the user choose easily without errors.
-![](https://github.com/ghadeer-eisa/Fuvi/blob/main/IMG_0544.jpg)
