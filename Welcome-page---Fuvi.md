@@ -27,3 +27,9 @@ After the user select the movie ,Movie information window will appear and allow 
 The seats window appear when the user finish his choices from The information movie window and click continue ,the user can select the seat , And the window will appear as many as number of seats chosen .
 The seats window shows the 3 block in each room and seat number  and make the non-available seat gray and can not click it ,and show the available seats in color ,That’s will help the user choose easily without errors.
 ![](https://github.com/ghadeer-eisa/Fuvi/blob/main/IMG_0544.jpg)
+
+After completing the movie information interface, this interface will appear, and it will allow the user to choose his requests from the menu that will be presented to him while watching the movie by clicking on + and increasing the number of requests from them, or by clicking on - by reducing the requests or leaving them empty and the total amount will appear, and after selecting more than one request will appear  and finally the Total requests at the end of the interface
+![](https://github.com/ghadeer-eisa/Fuvi/blob/main/menu.png)
+
+After completing all the interfaces, this interface will appear, showing information about the name of the movie , day, time, room number, total price for the menu , and the total prices, at the end  confirmation of the reservation or cancle it
+![](https://github.com/ghadeer-eisa/Fuvi/blob/main/movie.png)
