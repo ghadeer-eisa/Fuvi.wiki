@@ -36,10 +36,15 @@ After completing all the interfaces, this interface will appear, showing informa
 
 We have added new modifications to the first page
 We added an animated text displaying the project name to achieve the goal of adding graphics
-https://github.com/ghadeer-eisa/Fuvi/blob/main/Fpage.png
+![](https://github.com/ghadeer-eisa/Fuvi/blob/main/Fpage.png)
 
-And we add menu that consists of two elements: a wrapper and contains an exit from the page, and a show which contains two elements:
+And we add menu that consists of two elements: a wrapper and contains an exit from the page, and a show which contains two elements
+
 Viewing movies to the visitor without registration:
-https://github.com/ghadeer-eisa/Fuvi/blob/main/show%20movies.png
+![](https://github.com/ghadeer-eisa/Fuvi/blob/main/show%20movies.png)
+
 And About us to view our names:
-https://github.com/ghadeer-eisa/Fuvi/blob/main/About_us.png
+![](https://github.com/ghadeer-eisa/Fuvi/blob/main/About_us.png)
+
+We also added a special interface for the admin to be able to add and remove movies
+![](https://github.com/ghadeer-eisa/Fuvi/blob/main/Admin%20page.png)
