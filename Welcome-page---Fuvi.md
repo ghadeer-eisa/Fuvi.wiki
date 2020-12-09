@@ -33,3 +33,13 @@ After completing the movie information interface, this interface will appear, an
 
 After completing all the interfaces, this interface will appear, showing information about the name of the movie , day, time, room number, total price for the menu , and the total prices, at the end  confirmation of the reservation or cancle it
 ![](https://github.com/ghadeer-eisa/Fuvi/blob/main/movie.png)
+
+We have added new modifications to the first page
+We added an animated text displaying the project name to achieve the goal of adding graphics
+https://github.com/ghadeer-eisa/Fuvi/blob/main/Fpage.png
+
+And we add menu that consists of two elements: a wrapper and contains an exit from the page, and a show which contains two elements:
+Viewing movies to the visitor without registration:
+https://github.com/ghadeer-eisa/Fuvi/blob/main/show%20movies.png
+And About us to view our names:
+https://github.com/ghadeer-eisa/Fuvi/blob/main/About_us.png
