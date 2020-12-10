@@ -16,6 +16,9 @@ If the user has entered letters in the mobile number field, this message will ap
 
 When the registration is completed in the correct way, the sign in page will appear
 ![](https://github.com/ghadeer-eisa/Fuvi/blob/main/wiki_images/Sign%20in.png)
+This is Screen Shots from our Databases:
+Seats:
+![](https://github.com/ghadeer-eisa/Fuvi/blob/main/Seats%20database.png)
 
 
 After logging in the correct way, a list of pictures of movie posters will appear, the user scrolls through the arrows and then chooses the movie he wants to display its information
