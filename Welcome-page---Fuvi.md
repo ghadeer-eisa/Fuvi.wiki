@@ -53,6 +53,3 @@ We also added a special interface for the admin to be able to add and remove mov
 Finally, we added JWindow to confirm to the user that it has been successfully registered.
 ![](https://github.com/ghadeer-eisa/Fuvi/blob/main/JWindow.png)
 
-This is Screen Shots from our Databases:
-Seats:
-![](https://github.com/ghadeer-eisa/Fuvi/blob/main/Seats%20database.png)
