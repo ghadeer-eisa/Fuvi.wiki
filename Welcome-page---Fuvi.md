@@ -48,3 +48,6 @@ And About us to view our names:
 
 We also added a special interface for the admin to be able to add and remove movies
 ![](https://github.com/ghadeer-eisa/Fuvi/blob/main/Admin%20page.png)
+
+https://github.com/ghadeer-eisa/Fuvi/blob/main/JWindow.png
+Finally, we added JWindow to confirm to the user that it has been successfully registered.
