@@ -16,7 +16,8 @@ Primary key: Room number
 
 ![](https://github.com/ghadeer-eisa/Fuvi/blob/main/Rooms%20Database.png)
 
-Movie info Table which has information of movies 
+Movie info Table 
+which has information of movies 
 Primary key:id
 
 ![](https://github.com/ghadeer-eisa/Fuvi/blob/main/Movieinormation%20database.png)
@@ -24,6 +25,7 @@ Primary key:id
 
 
 Seats Table
+
 Primary key: Room number& seat number
 Foreign key: Room number references to room number in Rooms table
 user name references to user name in users
